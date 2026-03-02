@@ -1,0 +1,20 @@
+{
+  "short_name": "아카이브",
+  "name": "User의 글 아카이브",
+  "icons": [
+    {
+      "src": "/assets/images/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/assets/images/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#151b2e",
+  "theme_color": "#151b2e"
+}
